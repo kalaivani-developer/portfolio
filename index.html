@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kalaivani - Portfolio</title>
+    <style>
+
+/* Overall Page */
+body {
+    background-color: #17152B;
+    color: #F5F0FF;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: #30264A;
+    padding: 25px;
+}
+
+header h1 {
+    color: #FFD166;
+    margin: 10px;
+}
+
+header p {
+    color: #E9D5FF;
+}
+
+/* Navigation */
+nav {
+    background-color: #483D6B;
+    padding: 15px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #FFD166;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    scroll-margin-top: 20px;
+}
+
+h2 {
+    color: #D8B4FE;
+}
+
+section p {
+    color: #E9D5FF;
+}
+
+/* About Section */
+#about {
+    background-color: #25203D;
+    margin: 20px;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+#about h2 {
+    color: #FFD166;
+    font-size: 28px;
+}
+
+#about p {
+    color: #E9D5FF;
+    font-size: 17px;
+    line-height: 1.8;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* Skills Section */
+#skills {
+    background-color: #25203D;
+    margin: 20px;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+#skills h2 {
+    color: #FFD166;
+    font-size: 28px;
+}
+
+#skills ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#skills li {
+    background-color: #483D6B;
+    color: #FFFFFF;
+    padding: 12px;
+    margin: 10px auto;
+    max-width: 300px;
+    border-radius: 8px;
+    font-size: 17px;
+}
+/* Projects Section */
+#projects {
+    background-color: #25203D;
+    margin: 20px;
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+#projects h2 {
+    color: #FFD166;
+    font-size: 28px;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #483D6B;
+    padding: 20px;
+    width: 250px;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: #FFD166;
+}
+
+.project-card p {
+    color: #E9D5FF;
+    line-height: 1.6;
+}
+
+.project-card span {
+    display: inline-block;
+    background-color: #30264A;
+    color: #FFD166;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+/* Contact Section */
+#contact {
+    background-color: #25203D;
+    margin: 20px;
+    padding: 40px 20px;
+    border-radius: 15px;
+}
+
+#contact h2 {
+    color: #FFD166;
+    font-size: 28px;
+}
+
+#contact form {
+    max-width: 450px;
+    margin: auto;
+    text-align: left;
+}
+
+#contact label {
+    display: block;
+    color: #E9D5FF;
+    margin: 15px 0 8px;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #483D6B;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#contact input::placeholder,
+#contact textarea::placeholder {
+    color: #D8CBEA;
+}
+
+#contact button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #FFD166;
+    color: #17152B;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: #E9B949;
+}
+/* Footer Section */
+footer {
+    background-color: #30264A;
+    color: #E9D5FF;
+    padding: 25px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+footer h3 {
+    color: #FFD166;
+    font-size: 22px;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+#about img {
+    width: 250px;
+    height: auto;
+    border-radius: 15px;
+    border: 3px solid #FFD166;
+    margin: 15px;
+}
+#about p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #E9D5FF;
+    font-size: 17px;
+    line-height: 1.8;
+}
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Kalaivani S</h1>
+        <p>Web Development Enthusiast</p>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h2>Welcome to My Portfolio</h2>
+        <p>Hello! I am Kalaivani, a B.Tech Information Technology student.</p>
+    </section>
+
+<!-- About Section -->
+<section id="about">
+
+    <h2>About Me</h2><img src="image.jpg"
+     alt="Web developer working on a laptop">
+
+    <p>
+        Hello! My name is Kalaivani S.
+        I am currently pursuing B.Tech Information Technology.
+
+        I am interested in Web Development and learning
+        new technologies.
+
+        I enjoy creating websites and improving my
+        technical skills.
+    </p>
+
+</section>
+
+<!-- Skills Section -->
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>JavaScript - Learning</li>
+        <li>Node.js - Learning</li>
+    </ul>
+
+</section>
+<!-- Projects Section -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>
+                A personal portfolio website developed using
+                HTML and CSS to showcase my skills and projects.
+            </p>
+            <span>In Progress</span>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <h3>Digital Queue Management System</h3>
+            <p>
+                A team project designed to reduce waiting time,
+                overcrowding and confusion using a digital token system.
+            </p>
+            <span>In Progress</span>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+            <h3>Registration Form with Validation</h3>
+            <p>
+                A user registration form developed with input
+                validation to ensure users enter valid details.
+            </p>
+            <span>Completed</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form>
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message"
+                  placeholder="Enter your message"
+                  rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+<!-- Footer Section -->
+<footer>
+    <h3>Kalaivani S</h3>
+
+    <p>B.Tech Information Technology Student</p>
+
+    <p>
+        © 2026 Kalaivani S. All Rights Reserved.
+    </p>
+</footer>
+
+</body>
+
+
+</html>
